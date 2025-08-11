@@ -45,24 +45,6 @@ The dataset contains **1190 rows** and **12 columns**.
 
 ---
 
-## 🚀 How to Run
-1. **Clone this repository**
-   ```bash
-   git clone https://github.com/yourusername/heart-disease-prediction.git
-Navigate to project folder
-
-bash
-Copy
-Edit
-cd heart-disease-prediction
-Install dependencies
-
-bash
-Copy
-Edit
-pip install pandas scikit-learn
-Run the script or Jupyter Notebook
-
 📊 Model Details
 Algorithm: Logistic Regression
 
@@ -71,16 +53,14 @@ Train-Test Split: 80% training, 20% testing
 Metric: Accuracy
 
 📈 Results
-Model Accuracy: X% (replace with your score)
+Model Accuracy: 86.13% 
 
 Example Prediction:
 
-makefile
-Copy
-Edit
 Input: [52, 1, 3, 130, 250, 0, 1, 150, 0, 2.3, 2]
 Output: Heart Disease
 🔮 Future Improvements
+
 Use Random Forest or XGBoost for higher accuracy.
 
 Apply feature scaling and hyperparameter tuning.
